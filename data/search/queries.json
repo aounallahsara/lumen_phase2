@@ -1,0 +1,55 @@
+{
+  "frozen_at": "2026-12-04T16:38:54",
+  "queries": [
+    {
+      "cls": "earn",
+      "nom": "earn",
+      "desc": "company earnings profit financial results"
+    },
+    {
+      "cls": "acq",
+      "nom": "acq",
+      "desc": "acquisition merger takeover stake"
+    },
+    {
+      "cls": "money-fx",
+      "nom": "money-fx",
+      "desc": "foreign exchange currency market rates"
+    },
+    {
+      "cls": "grain",
+      "nom": "grain",
+      "desc": "grain production export market"
+    },
+    {
+      "cls": "crude",
+      "nom": "crude",
+      "desc": "oil petroleum production prices"
+    },
+    {
+      "cls": "trade",
+      "nom": "trade",
+      "desc": "international trade imports exports"
+    },
+    {
+      "cls": "interest",
+      "nom": "interest",
+      "desc": "interest rates monetary policy"
+    },
+    {
+      "cls": "ship",
+      "nom": "ship",
+      "desc": "shipping freight cargo vessels"
+    },
+    {
+      "cls": "wheat",
+      "nom": "wheat",
+      "desc": "wheat harvest production exports"
+    },
+    {
+      "cls": "corn",
+      "nom": "corn",
+      "desc": "corn maize harvest exports"
+    }
+  ]
+}

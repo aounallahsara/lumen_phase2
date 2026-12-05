@@ -1,0 +1,448 @@
+{
+  "user": "chetti",
+  "history": [
+    {
+      "id": "fc3b3b53e4",
+      "date": "2026-11-29T12:40:04",
+      "query_raw": "opec",
+      "query_terms": [
+        "opec"
+      ],
+      "params": {
+        "model": "TF-IDF",
+        "matching": "Cosine",
+        "K": 5,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "21058",
+          "score": 0.4666,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "newid": "21131",
+          "score": 0.1715,
+          "relevant": false
+        }
+      ],
+      "elapsed_ms": 0.1,
+      "test_class": null,
+      "saved": false,
+      "saved_date": null,
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-11-29T12:40:04",
+          "type": "Query searched",
+          "detail": "Raw: opec → opec · 0 ms"
+        }
+      ]
+    },
+    {
+      "id": "28e1c1b72e",
+      "date": "2026-11-29T12:40:47",
+      "query_raw": "crude",
+      "query_terms": [
+        "crude"
+      ],
+      "params": {
+        "model": "TF-IDF",
+        "matching": "Cosine",
+        "K": 5,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "21274",
+          "score": 0.3332,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "newid": "21067",
+          "score": 0.2344,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "newid": "21076",
+          "score": 0.1657,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "newid": "21363",
+          "score": 0.1196,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "newid": "21267",
+          "score": 0.1082,
+          "relevant": true
+        }
+      ],
+      "elapsed_ms": 0.2,
+      "test_class": "crude",
+      "saved": false,
+      "saved_date": null,
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-11-29T12:40:47",
+          "type": "Query searched",
+          "detail": "Raw: crude → crude · 0 ms"
+        }
+      ]
+    },
+    {
+      "id": "9e6f5de18e",
+      "date": "2026-11-29T12:41:11",
+      "query_raw": "crude",
+      "query_terms": [
+        "crude"
+      ],
+      "params": {
+        "model": "TF-IDF",
+        "matching": "Cosine",
+        "K": 5,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "21274",
+          "score": 0.3332,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "newid": "21067",
+          "score": 0.2344,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "newid": "21076",
+          "score": 0.1657,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "newid": "21363",
+          "score": 0.1196,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "newid": "21267",
+          "score": 0.1082,
+          "relevant": false
+        }
+      ],
+      "elapsed_ms": 0.1,
+      "test_class": null,
+      "saved": false,
+      "saved_date": null,
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-11-29T12:41:11",
+          "type": "Query searched",
+          "detail": "Raw: crude → crude · 0 ms"
+        }
+      ]
+    },
+    {
+      "id": "f0abd0914e",
+      "date": "2026-11-29T12:41:41",
+      "query_raw": "money-fx",
+      "query_terms": [
+        "money",
+        "fx"
+      ],
+      "params": {
+        "model": "TF-IDF",
+        "matching": "Cosine",
+        "K": 5,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "21400",
+          "score": 0.5045,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "newid": "21158",
+          "score": 0.0587,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "newid": "21250",
+          "score": 0.0562,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "newid": "21015",
+          "score": 0.0555,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "newid": "21277",
+          "score": 0.0396,
+          "relevant": true
+        }
+      ],
+      "elapsed_ms": 0.2,
+      "test_class": "money-fx",
+      "saved": false,
+      "saved_date": null,
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-11-29T12:41:41",
+          "type": "Query searched",
+          "detail": "Raw: money-fx → money · fx · 0 ms"
+        }
+      ]
+    },
+    {
+      "id": "9a9e7e3972",
+      "date": "2026-11-29T12:41:48",
+      "query_raw": "money-fx oil",
+      "query_terms": [
+        "money",
+        "fx",
+        "oil"
+      ],
+      "params": {
+        "model": "TF-IDF",
+        "matching": "Cosine",
+        "K": 5,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "21400",
+          "score": 0.4654,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "newid": "21380",
+          "score": 0.0815,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "newid": "21249",
+          "score": 0.0683,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "newid": "21058",
+          "score": 0.0679,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "newid": "21363",
+          "score": 0.0659,
+          "relevant": false
+        }
+      ],
+      "elapsed_ms": 0.1,
+      "test_class": null,
+      "saved": false,
+      "saved_date": null,
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-11-29T12:41:48",
+          "type": "Query searched",
+          "detail": "Raw: money-fx oil → money · fx · oil · 0 ms"
+        }
+      ]
+    },
+    {
+      "id": "20a4306cb0",
+      "date": "2026-11-29T12:42:05",
+      "query_raw": "money-fx oil",
+      "query_terms": [
+        "money",
+        "fx",
+        "oil"
+      ],
+      "params": {
+        "model": "TF-IDF",
+        "matching": "Cosine",
+        "K": 5,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "21400",
+          "score": 0.4654,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "newid": "21380",
+          "score": 0.0815,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "newid": "21249",
+          "score": 0.0683,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "newid": "21058",
+          "score": 0.0679,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "newid": "21363",
+          "score": 0.0659,
+          "relevant": false
+        }
+      ],
+      "elapsed_ms": 0.2,
+      "test_class": null,
+      "saved": false,
+      "saved_date": null,
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-11-29T12:42:05",
+          "type": "Query searched",
+          "detail": "Raw: money-fx oil → money · fx · oil · 0 ms"
+        }
+      ]
+    },
+    {
+      "id": "fc6efa278f",
+      "date": "2026-12-05T12:17:23",
+      "query_raw": "OPEC",
+      "query_terms": [
+        "opec"
+      ],
+      "params": {
+        "model": "TF",
+        "matching": "Cosine",
+        "K": 10,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "1306",
+          "score": 0.2407,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "newid": "1387",
+          "score": 0.2083,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "newid": "1692",
+          "score": 0.1294,
+          "relevant": false
+        }
+      ],
+      "elapsed_ms": 0.2,
+      "test_class": null,
+      "saved": false,
+      "saved_date": null,
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-12-05T12:17:23",
+          "type": "Query searched",
+          "detail": "Raw: OPEC → opec · 0 ms"
+        }
+      ]
+    },
+    {
+      "id": "1cf9cd316a",
+      "date": "2026-12-05T12:17:23",
+      "query_raw": "OPEC",
+      "query_terms": [
+        "opec"
+      ],
+      "params": {
+        "model": "TF",
+        "matching": "Cosine",
+        "K": 10,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "1306",
+          "score": 0.2407,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "newid": "1387",
+          "score": 0.2083,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "newid": "1692",
+          "score": 0.1294,
+          "relevant": false
+        }
+      ],
+      "elapsed_ms": 0.2,
+      "test_class": null,
+      "saved": true,
+      "saved_date": "2026-12-05T12:17:26",
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-12-05T12:17:23",
+          "type": "Query searched",
+          "detail": "Raw: OPEC → opec · 0 ms"
+        },
+        {
+          "ts": "2026-12-05T12:17:26",
+          "type": "Search saved",
+          "detail": "3 results · TF / Cosine / K=10"
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "term_weights": {
+      "fx": 3.0,
+      "money": 3.0,
+      "opec": 3.0,
+      "crude": 2.0,
+      "oil": 2.0
+    },
+    "relevant_docs": [],
+    "class_interest": {}
+  }
+}

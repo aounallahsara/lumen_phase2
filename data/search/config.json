@@ -1,0 +1,22 @@
+{
+  "model": "tf",
+  "matching": "cosine",
+  "bool_mode": "OR",
+  "max_terms": 12,
+  "overflow": "reject",
+  "k": 10,
+  "index": "LUM-001",
+  "n_docs": 700,
+  "classes": [
+    "earn",
+    "acq",
+    "money-fx",
+    "grain",
+    "crude",
+    "trade",
+    "interest",
+    "ship",
+    "wheat",
+    "corn"
+  ]
+}

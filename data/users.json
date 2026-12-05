@@ -1,0 +1,19 @@
+{
+  "admin": {
+    "salt": "34c982973d6ba9d203295ad19afc9fff",
+    "hash": "089ebb1ac99a06861944b851a1d68fde85b0c264e2f6e6bdef3b50e473d9b34d",
+    "role": "admin"
+  },
+  "aounallah": {
+    "salt": "56546293bcbfa87378308a061a051db0",
+    "hash": "0eb29f4220461408ad854a5ae5dd6a77fe1026e90ded34f642f3c60246472ef0",
+    "role": "user",
+    "email": "aounallahmeriem6@gmail.com"
+  },
+  "chetti": {
+    "salt": "69dcd0d149c8d03accef2611679bab68",
+    "hash": "397e32554405bedfbb54409b40daa7be8ec6b8d72330b834929c303c9a908faa",
+    "role": "user",
+    "email": "aounallahmeriem6@gmail.com"
+  }
+}

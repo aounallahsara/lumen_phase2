@@ -1,0 +1,90 @@
+{
+  "user": "aounallah",
+  "history": [
+    {
+      "id": "6be8b7d9e8",
+      "date": "2026-11-26T20:28:00",
+      "query_raw": "OIL",
+      "query_terms": [
+        "oil"
+      ],
+      "params": {
+        "model": "TF-IDF",
+        "matching": "Cosine",
+        "K": 5,
+        "index": "LUM-001"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "newid": "0127",
+          "score": 0.3513,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "newid": "0352",
+          "score": 0.2943,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "newid": "1711",
+          "score": 0.2923,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "newid": "1616",
+          "score": 0.2858,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "newid": "0144",
+          "score": 0.2618,
+          "relevant": false
+        }
+      ],
+      "elapsed_ms": 0.2,
+      "test_class": null,
+      "saved": true,
+      "saved_date": "2026-11-26T20:28:12",
+      "downloads": [],
+      "events": [
+        {
+          "ts": "2026-11-26T20:28:00",
+          "type": "Query searched",
+          "detail": "Raw: OIL → oil · 0 ms"
+        },
+        {
+          "ts": "2026-11-26T20:28:06",
+          "type": "Relevance updated",
+          "detail": "1 marked relevant (0127) · OIL"
+        },
+        {
+          "ts": "2026-11-26T20:28:09",
+          "type": "Relevance updated",
+          "detail": "2 marked relevant (0127, 0352) · OIL"
+        },
+        {
+          "ts": "2026-11-26T20:28:12",
+          "type": "Search saved",
+          "detail": "5 results · TF-IDF / Cosine / K=5"
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "term_weights": {
+      "oil": 1.0
+    },
+    "relevant_docs": [
+      "0127",
+      "0352"
+    ],
+    "class_interest": {
+      "crude": 1.0
+    }
+  }
+}
